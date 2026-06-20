@@ -1,6 +1,6 @@
 # Linux_tutorials_and_things_to_know
 
-## Set system to auto login (useful for headless systems)
+## Set system to auto login specific user (useful for headless systems)
 - open file `sudo systemctl edit getty@tty1.service`
 - add this on top where it belongs
 ```
